@@ -50,6 +50,7 @@ pipeline{
         stage('Build'){
             steps{
                 echo 'Building the application...'
+                bat 'docker build -t demo-app .'
             }
         }
         stage('Run'){
