@@ -54,7 +54,7 @@ pipeline{
         }
         stage('Run'){
             steps{
-                sh 'docker run -d -p 3000:3000 --name demo-container demo-app'
+                bat 'docker run -d -p 3000:3000 --name demo-container demo-app'
                 echo 'Running the application...'
             }
         }
